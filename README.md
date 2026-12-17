@@ -1,0 +1,33 @@
+# VASTURYA
+### Intelligent Sustainable Living · Architectural visualization study
+
+![VASTURYA dusk exterior, an original project render](media/dusk.webp)
+
+VASTURYA is a digital residential design study by **Prince Kumar**. It explores how layered façades, sheltered outdoor spaces, and architectural visualization can be presented together in an interactive engineering workstation.
+
+> Concept and simulation only. Not a constructed building, field-tested system, or construction-ready design.
+
+## Design direction
+
+- White horizontal slab bands and warm timber accents break down the massing.
+- Glass balustrades and a glazed canopy bring daylight into sheltered outdoor spaces.
+- Raised planting, a rooftop pergola, and a sky garden extend the living areas outdoors.
+
+## Live workstation evidence
+
+![Cropped browser screenshot of the live VASTURYA WebGL viewport](media/workstation-webgl.webp)
+
+This is a **cropped screenshot of the running workstation**, not an architectural render. The local React and Three.js build loaded in Microsoft Edge at both 1440×900 and 1024×768 with HTTP 200, one WebGL canvas, and no browser page exceptions during the load check. The crop removes private project metrics and surrounding controls.
+
+## Render gallery
+
+| Daylight façade | Sky garden | Glazed canopy |
+| --- | --- | --- |
+| ![Daylight façade](media/daylight.webp) | ![Rooftop pergola and planting](media/sky-garden.webp) | ![Glazed canopy exterior detail](media/canopy.webp) |
+| Layered silhouette and material contrast | Outdoor seating under a louvered pergola | Light and transparency at the balcony edge |
+
+These are original project renders. Web-ready copies have been re-encoded and stripped of embedded metadata.
+
+## Scope of this repository
+
+This public repository is a **visual showcase**, not a source release. Detailed plans, site information, dimensions, cost estimates, models, and the private workstation source are intentionally excluded. The project name and visuals document a design exercise; no engineering approvals or energy performance claims are implied.
