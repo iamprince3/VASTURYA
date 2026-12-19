@@ -1,4 +1,10 @@
 # VASTURYA
+
+[![VASTURYA visual tour poster](showcase/video-poster.png)](showcase/visual-tour.mp4)
+
+[Watch the 16-second tour](showcase/visual-tour.mp4) · [View the animated gallery](showcase/visual-tour.gif) · [Read the case notes](showcase/CASE-STUDY.md)
+
+Four already-public exterior concept renders. The tour edits stills, not live footage.
 ### Intelligent Sustainable Living · Architectural visualization study
 
 ![VASTURYA dusk exterior, an original project render](media/dusk.webp)
