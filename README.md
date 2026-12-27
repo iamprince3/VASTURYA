@@ -37,3 +37,12 @@ These are original project renders. Web-ready copies have been re-encoded and st
 ## Scope of this repository
 
 This public repository is a **visual showcase**, not a source release. Detailed plans, site information, dimensions, cost estimates, models, and the private workstation source are intentionally excluded. The project name and visuals document a design exercise; no engineering approvals or energy performance claims are implied.
+
+
+## Corporate technical portfolio
+
+New professional portfolio report and editable animated presentation. Original implementation and earlier evidence remain unchanged.
+
+- [PDF report (7 pages)](Documentation/Corporate_Portfolio/VASTURYA_Corporate_Engineering_Report.pdf)
+- [PowerPoint (8 slides, native Fade)](Documentation/Corporate_Portfolio/VASTURYA_Corporate_Engineering_Presentation.pptx)
+- [Portfolio evidence index and checksums](Documentation/Corporate_Portfolio/README.md)
