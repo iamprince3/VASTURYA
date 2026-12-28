@@ -46,3 +46,10 @@ New professional portfolio report and editable animated presentation. Original i
 - [PDF report (7 pages)](Documentation/Corporate_Portfolio/VASTURYA_Corporate_Engineering_Report.pdf)
 - [PowerPoint (8 slides, native Fade)](Documentation/Corporate_Portfolio/VASTURYA_Corporate_Engineering_Presentation.pptx)
 - [Portfolio evidence index and checksums](Documentation/Corporate_Portfolio/README.md)
+
+
+## Reproduction reference index
+
+Documented concept; exact executable evidence limited.
+
+- Project-specific technical documentation: [Documentation/Industrial_SOP/VASTURYA_README_SOP.md](https://github.com/iamprince3/VASTURYA/blob/3d01d8d27a89e05629f2ae632f65d113d3a0bdc5/Documentation/Industrial_SOP/VASTURYA_README_SOP.md)
